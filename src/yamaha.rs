@@ -14,7 +14,7 @@
 //! 2.0/2.4, transcribed as int-over-256 multipliers in [`crate::tables`]).
 //!
 //! There is **no block header**: the decoder starts with predictor 0 and
-//! step [`YAMAHA_STEP_MIN`](crate::tables::YAMAHA_STEP_MIN), and decodes
+//! step [`YAMAHA_STEP_MIN`], and decodes
 //! nibbles sequentially from the packet. Each byte yields two samples —
 //! per the manual and the WAV convention, the **low nibble is decoded
 //! first**, then the high nibble. For stereo, channels are
